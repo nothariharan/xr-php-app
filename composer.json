@@ -1,0 +1,1 @@
+{ "name": "xrphp/app", "require": { "xrphp/strkit": "^1.0" }, "autoload": { "psr-4": { "XrPhp\App\\": "src/" } } }
